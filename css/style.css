@@ -1,0 +1,194 @@
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Urbanist", sans-serif;
+}
+
+/* HEADER */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+}
+
+header img {
+  width: 120px;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  color: #34415a;
+  text-decoration: none;
+}
+
+/* BANNER */
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 60px;
+  margin: 20px;
+  background: #e5e5e5;
+  border-radius: 10px;
+}
+
+.banner-text {
+  width: 50%;
+}
+
+.banner h2 {
+  color: #34415a;
+  font-size: 40px;
+}
+
+.banner h2 span {
+  color: #ef3f6e;
+}
+
+.banner p {
+  color: #697386;
+  margin: 20px 0;
+  line-height: 1.5;
+}
+
+.botao {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #ef3f6e;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.banner-img {
+  width: 50%;
+  text-align: center;
+}
+
+.banner-img img {
+  width: 100%;
+  max-width: 500px;
+}
+.check h2 {
+  font-size: 30px;
+  color: #34415a;
+  text-align: center;
+  font-weight: 400;
+}
+
+.check ul {
+  display: flex;
+  justify-content: space-around;
+  gap: 2vw;
+  padding: 20px;
+}
+
+.check h3 {
+  color: #34415a;
+  font-weight: 560;
+  padding: 2vw;
+}
+
+.check p {
+  font-size: 2vw;
+  color: gray;
+  padding: 2vw;
+}
+
+.join {
+  align-items: center;
+  margin: 40px auto;
+  padding: 40px 60px;
+  margin: 20px;
+  background: #f9dbf7;
+  border-radius: 10px;
+}
+
+.join h2 {
+  padding: 20px;
+  color: #ef3f6e;
+  text-align: center;
+}
+
+.join h3 {
+  padding: 20px;
+  text-align: center;
+  color: #34415a;
+  font-size: 4vw;
+  font-weight: 560;
+}
+
+.join h3 span {
+  border-bottom: #ef3f6e 1px solid;
+  color: #ef3f6e;
+}
+
+.join a {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #ef3f6e;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin: 20px;
+  
+}
+
+footer{
+    text-align: center;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    padding: 2vw;
+    gap: 3vw;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .banner {
+    flex-direction: column;
+    margin: 20px;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .banner-text,
+  .banner-img {
+    width: 100%;
+  }
+
+  .banner h2 {
+    font-size: 30px;
+  }
+
+  .banner-img {
+    margin-top: 30px;
+  }
+}
